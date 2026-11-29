@@ -1,0 +1,17 @@
+    }
+        parent[b] = a;
+        if (rnk[a] == rnk[b]) rnk[a]++;
+    void unite(int a, int b) {
+        if (rnk[a] < rnk[b]) swap(a, b);
+
+    }
+        return x;
+        }
+            x = parent[x];
+            parent[x] = parent[parent[x]];
+        while (parent[x] != x) {
+    int find(int x) {
+
+public:
+    vector<int> parent, rnk;
+class Solution {
