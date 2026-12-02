@@ -1,0 +1,17 @@
+
+        parent.resize(n);
+        iota(parent.begin(), parent.end(), 0);
+    string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {
+        int n = s.size();
+
+public:
+        return x;
+    }
+            parent[x] = parent[parent[x]];
+            x = parent[x];
+        }
+        while (parent[x] != x) {
+    int find(int x) {
+
+    vector<int> parent;
+class Solution {
