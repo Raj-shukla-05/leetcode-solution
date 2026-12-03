@@ -1,0 +1,17 @@
+
+        if (itemOrder.empty() || groupOrder.empty()) return {};
+
+        vector<vector<int>> members(m);
+        for (int item : itemOrder) {
+            members[group[item]].push_back(item);
+        }
+
+        vector<int> result;
+        result.reserve(n);
+        for (int g : groupOrder) {
+            result.insert(result.end(), members[g].begin(), members[g].end());
+        }
+
+        return result;
+    }
+};
