@@ -1,0 +1,9 @@
+                    st.pop_back();
+                    continue;
+                }
+            }
+            st.push_back(c);
+        }
+        return st;
+    }
+};
