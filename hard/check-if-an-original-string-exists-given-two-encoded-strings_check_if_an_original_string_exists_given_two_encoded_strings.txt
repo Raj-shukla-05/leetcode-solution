@@ -1,0 +1,40 @@
+                    }
+                }
+            }
+        } else if (d > 0) {
+            if (j < m) {
+                if (isdigit(b[j])) {
+                    int num = 0;
+                    for (int k = j; k < m && k < j + 3 && isdigit(b[k]) && !res; k++) {
+                        num = num * 10 + (b[k] - '0');
+                        res = dfs(i, k + 1, d - num);
+                    }
+                } else {
+                    res = dfs(i, j + 1, d - 1);
+                }
+            }
+        } else {
+            if (i < n) {
+                if (isdigit(a[i])) {
+                    int num = 0;
+                    for (int k = i; k < n && k < i + 3 && isdigit(a[k]) && !res; k++) {
+                        num = num * 10 + (a[k] - '0');
+                        res = dfs(k + 1, j, d + num);
+                    }
+                } else {
+                    res = dfs(i + 1, j, d + 1);
+                }
+            }
+        }
+        r = res ? 1 : 2;
+        return res;
+    }
+
+public:
+    bool possiblyEquals(string s1, string s2) {
+        a = s1; b = s2;
+        n = a.size(); m = b.size();
+        memset(memo, 0, sizeof(memo));
+        return dfs(0, 0, 0);
+    }
+};
